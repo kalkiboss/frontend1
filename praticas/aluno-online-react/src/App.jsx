@@ -7,6 +7,7 @@ import Notas from './pages/Notas/Notas';
 import Boletos from './pages/Boletos/Boletos';
 import Requerimentos from './pages/Requerimentos/Requerimentos';
 import Login from './pages/Login/Login';
+import RequerimentoForm from './forms/RequerimentoForm';
 
 function PrivateRoute({ children }) {
   const { autenticado } = useAuth();
@@ -31,7 +32,12 @@ function App() {
         <Route path="faltas" element={<Faltas />} />
         <Route path="notas" element={<Notas />} />
         <Route path="boletos" element={<Boletos />} />
-        <Route path="requerimentos" element={<Requerimentos />} />
+
+        <Route path="requerimentos">
+          <Route index element={<Requerimentos />} />
+          <Route path="novo" element={<RequerimentoForm />} />
+        </Route>
+
       </Route>
 
       <Route path="*" element={<Navigate to="/" replace />} />
