@@ -5,6 +5,11 @@ import './Sidebar.css';
 function Sidebar() {
   const navLinkClass = ({ isActive }) => (isActive ? 'active' : '');
   
+  const fecharMenu = () => {
+    const toggle = document.getElementById('menu-toggle');
+    if (toggle) toggle.checked = false;
+  };
+  
   const { logout } = useAuth();
 
   return (
@@ -20,7 +25,7 @@ function Sidebar() {
           <span>Aluno Online</span>
         </div>
         <nav className="menu">
-          <ul>
+          <ul onClick={fecharMenu}>
             <li>
               <NavLink to="/" className={navLinkClass} end>
                 Dashboard
