@@ -1,4 +1,12 @@
 {
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Kayã Kalki",
+      "email": "aluno@email.com",
+      "senha": "123456"
+    }
+  ],
   "requerimentos": [
     {
       "id": "1",
@@ -34,6 +42,13 @@
       "data": "2026-06-11",
       "situacao": "Pendente",
       "id": "zioFI6Q31eI"
+    },
+    {
+      "tipo": "Matrícula",
+      "descricao": "teste de matricula",
+      "data": "2026-06-18",
+      "situacao": "Pendente",
+      "id": "CuOtF5pqQcw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
